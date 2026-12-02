@@ -1,0 +1,14 @@
+[[buildpacks]]
+uri = "./maven"
+id = "rockcraft-buildpacks/maven"
+
+[[order]]
+[[order.group]]
+id = "rockcraft-buildpacks/maven"
+
+[build]
+image = "!!image!!"
+
+[run]
+[[run.images]]
+image = "!!image!!"

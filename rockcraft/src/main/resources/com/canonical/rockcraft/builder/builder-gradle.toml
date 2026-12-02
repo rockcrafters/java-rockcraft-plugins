@@ -1,0 +1,14 @@
+[[buildpacks]]
+uri = "./gradle"
+id = "rockcraft-buildpacks/gradle"
+
+[[order]]
+[[order.group]]
+id = "rockcraft-buildpacks/gradle"
+
+[build]
+image = "!!image!!"
+
+[run]
+[[run.images]]
+image = "!!image!!"
