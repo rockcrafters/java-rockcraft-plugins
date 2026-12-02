@@ -1,0 +1,39 @@
+# Buildpack API version
+api = "!!version!!"
+
+[buildpack]
+version = "{{.version}}"
+id = "rockcraft-buildpacks/gradle"
+name = "Rockcraft Buildpack for Gradle"
+keywords = ["java", "gradle", "build-system"]
+
+[[stacks]]
+id = "*"
+
+[[targets]]
+os = "linux"
+arch = "amd64"
+
+[[targets]]
+os = "linux"
+arch = "arm64"
+
+[[targets]]
+os = "linux"
+arch = "armhf"
+
+[[targets]]
+os = "linux"
+arch = "i386"
+
+[[targets]]
+os = "linux"
+arch = "ppc64el"
+
+[[targets]]
+os = "linux"
+arch = "riscv64"
+
+[[targets]]
+os = "linux"
+arch = "s390x"
